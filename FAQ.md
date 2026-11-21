@@ -10,10 +10,12 @@ No. `publish-prep` writes the file and prints the next command (`steamcmd ... +w
 
 A build is not a load. `not-seen` means no log line names the mod. Check the loader version and the plugin folder, and run the game again after installing.
 
-## Known issues in 0.1.0
+## Known issues fixed in 0.1.1
 
-Found while verifying this wiki; not fixed in 0.1.0.
+1. `publish-prep workshop` without `--visibility` wrote `"visibility" "None"` into the VDF. Since 0.1.1 it defaults to `2` (private).
+2. `proof` matched the mod name as a substring, so `--mod Missing` returned `errored` from another mod's `MissingMethodException`. Since 0.1.1 the name must match a whole identifier.
 
-1. `publish-prep workshop` without `--visibility` writes `"visibility" "None"` into the VDF, where the skill says private (`2`) is the default. Pass `--visibility 2`.
-2. `proof` matches the mod name as a case-insensitive substring in error lines. On the `farm` fixture, `--mod Missing` returns `errored` because another mod's error line contains `MissingMethodException`. Read `error_lines` before trusting an `errored` verdict.
+## Behaviour to know
+
+1.
 3. The Workshop VDF is written next to the content folder, not inside it.

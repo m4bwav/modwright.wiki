@@ -147,4 +147,4 @@ The written `manifest.json`:
 }
 ```
 
-In 0.1.0 a Workshop VDF made without `--visibility` holds `"visibility" "None"`; pass `--visibility 2` for private. See [FAQ](FAQ#known-issues-in-010).
+Without `--visibility` the VDF holds `"visibility" "2"` (private). 0.1.0 wrote `"None"` here; see [FAQ](FAQ#known-issues-fixed-in-011).

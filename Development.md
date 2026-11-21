@@ -15,4 +15,4 @@ There is no CI; run the tests locally before merging.
 python -m pytest -q
 ```
 
-At 0.1.0 this reports 16 passed.
+At 0.1.1 this reports 18 passed.

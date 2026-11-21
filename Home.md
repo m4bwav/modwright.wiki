@@ -19,6 +19,6 @@ It is not for Minecraft (minewright), Roblox (roblox-agent) or MADNESS Project N
 - [How detection works](How-Detection-Works): engine, runtime, anti-cheat and loader markers.
 - [Exit codes and errors](Exit-Codes-And-Errors)
 - [Recipes](Recipes): the full modding workflow.
-- [FAQ](FAQ), including known issues in 0.1.0.
+- [FAQ](FAQ), including the 0.1.0 issues fixed in 0.1.1.
 - [Versions and upgrading](Versions-And-Upgrading)
 - [Development](Development)
