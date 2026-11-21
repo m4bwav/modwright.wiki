@@ -17,5 +17,4 @@ A build is not a load. `not-seen` means no log line names the mod. Check the loa
 
 ## Behaviour to know
 
-1.
-3. The Workshop VDF is written next to the content folder, not inside it.
+- The Workshop VDF is written next to the content folder, not inside it.
