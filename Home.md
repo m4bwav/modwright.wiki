@@ -1,4 +1,4 @@
-modwright is a Claude Code plugin for modding PC games safely and proving the mod works. It has one skill, `modwright`, and one standard-library Python script, `mw.py`, with five commands.
+modwright is an agent plugin for modding PC games safely and proving the mod works. It has one skill, `modwright`, and one standard-library Python script, `mw.py`, with five commands.
 
 A mod counts as done only when a loader log line names it and the owner has seen it work in game.
 
