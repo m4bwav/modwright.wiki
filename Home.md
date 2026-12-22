@@ -15,7 +15,7 @@ It is not for Minecraft (minewright), Roblox (roblox-agent) or MADNESS Project N
 ## Pages
 
 - [Getting started](Getting-Started): install, first scan.
-- [Commands](Commands): every `mw.py` command and option.
+- [Commands](Commands): the `mw.py` commands in use.
 - [Command list](Command-List): every command of `mw.py` 0.2.10 with its options, from the tool's own help.
 - [How detection works](How-Detection-Works): engine, runtime, anti-cheat and loader markers.
 - [Exit codes and errors](Exit-Codes-And-Errors)
